@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Tableau de bord E-Wallet</title>
+  <link rel="stylesheet" href="/src/Css/dashboard.css">
+</head>
+<body>
+    <!-- Sidebar -->
+  <aside class="sidebar">
+    <div class="sidebar-logo">
+      <img src="/src/assets/e-Wallet6.gif" alt="Logo E-Wallet">
+      <h2>E-Wallet</h2>
+    </div>
+    <ul class="sidebar-menu">
+      <li class="active"><a href="#">Tableau de bord</a></li>
+      <li><a href="#">Transactions</a></li>
+      <li><a href="#">Envoyer</a></li>
+      <li><a href="#">Profil</a></li>
+      <li><a href="index.html">Se déconnecter</a></li>
+    </ul>
+  </aside>
+  <!-- Contenu principal -->
+  <main class="main-content">
+    <header class="topbar">
+      <h1 id="welcome_message"> </h1>
+      <span id="date" class="topbar-date"> </span>
+    </header>
+
+    <!-- Cartes du dashboard -->
+    <section class="dashboard-cards">
+      <div class="card balance-card">
+      
+
+    <h1>Recharger une carte</h1>
+
+    <label>Cartes (sélectionnez une seule) :</label>
+    <div id="cardsContainer" class="cards-list"></div>
+
+    <input id="cardPassword" type="password" placeholder="Mot de passe carte" />
+
+    <input id="montantPayer" type="number" placeholder="Montant (MAD)" min="1" />
+
+    <button id="recharger">Recharger</button>
+    <button id="annuler" onclick="window.location.href='dashboard.html'">Annuler</button>
+
+    <script type="module" src="/src/Controller/rechargercont.js" ></script>
+</body>
+</html>

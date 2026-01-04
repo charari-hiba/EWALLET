@@ -1,0 +1,323 @@
+/* =====================
+   RESET
+===================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Inter', sans-serif;
+}
+
+/* =====================
+   GLOBAL
+===================== */
+body {
+  display: flex;
+  background: #f5f7fa;
+  color: #333;
+}
+
+/* =====================
+   SIDEBAR
+===================== */
+.sidebar {
+  width: 250px;
+  background: #8e7491;
+  min-height: 100vh;
+  color: #fff;
+  padding: 20px;
+}
+
+.sidebar-logo {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.sidebar-logo img {
+  width: 50px;
+  margin-bottom: 10px;
+}
+
+.sidebar h2 {
+  font-size: 1.5rem;
+}
+
+.sidebar-menu {
+  list-style: none;
+}
+
+.sidebar-menu li {
+  margin: 15px 0;
+}
+
+.sidebar-menu li a {
+  text-decoration: none;
+  color: #fff;
+  font-weight: 500;
+  display: block;
+  padding: 10px 15px;
+  border-radius: 10px;
+  transition: background 0.3s;
+}
+
+.sidebar-menu li.active a,
+.sidebar-menu li a:hover {
+  background: rgba(255,255,255,0.2);
+}
+
+/* =====================
+   MAIN CONTENT
+===================== */
+.main-content {
+  flex: 1;
+  padding: 30px;
+}
+
+/* =====================
+   TOPBAR
+===================== */
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.topbar h1 {
+  font-size: 1.8rem;
+}
+
+.topbar-date {
+  font-size: 0.9rem;
+  color: #666;
+}
+
+/* =====================
+   DASHBOARD CARDS
+===================== */
+.dashboard-cards {
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: #fff;
+  border-radius: 20px;
+  padding: 20px;
+  flex: 1;
+  min-width: 350px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+}
+
+/* =====================
+   BALANCE CARD
+===================== */
+.balance-card {
+  background: linear-gradient(135deg, #a18cd1, #fbc2eb);
+  color: #fff;
+  text-align: center;
+}
+
+.balance-card h3 {
+  font-weight: 500;
+  margin-bottom: 10px;
+}
+
+.balance-card h1 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+/* =====================
+   ACTION BUTTONS
+===================== */
+.card-actions {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+.card-actions button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 1rem;
+  color: #fff;
+  background: linear-gradient(135deg, #ac39cf, #ec74d6);
+  transition: background 0.3s, transform 0.2s;
+}
+
+.card-actions button:hover {
+  background: linear-gradient(135deg, #b93ca9, #a5208d);
+  transform: translateY(-2px);
+}
+
+.card-actions button img {
+  width: 20px;
+  height: 20px;
+  object-fit: contain;
+}
+
+/* =====================
+   TRANSACTIONS TABLE
+===================== */
+.transactions-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+.transactions-table thead {
+  background: #f0f0f0;
+}
+
+.transactions-table th,
+.transactions-table td {
+  padding: 12px;
+  text-align: left;
+  font-size: 0.9rem;
+}
+
+.transactions-table tbody tr {
+  transition: background 0.3s;
+  cursor: pointer;
+}
+
+.transactions-table tbody tr:hover {
+  background: #f5f7fa;
+}
+
+/* =====================
+   TRANSACTION BADGES
+===================== */
+.badge {
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.badge.debit {
+  background: #ffe5e5;
+  color: #d60000;
+}
+
+.badge.credit {
+  background: #e5fff1;
+  color: #0f8f4a;
+}
+
+/* =====================
+   AMOUNT COLORS
+===================== */
+.amount-debit {
+  color: #d60000;
+  font-weight: 600;
+}
+
+.amount-credit {
+  color: #0f8f4a;
+  font-weight: 600;
+}
+
+/* =====================
+   EMPTY STATE
+===================== */
+.no-transactions {
+  text-align: center;
+  padding: 20px;
+  color: #888;
+  font-style: italic;
+}
+
+/* =====================
+   FORM / PAGE STYLES
+===================== */
+.form-section {
+  max-width: 600px;
+  margin: 20px auto;
+}
+
+.form-card {
+  max-width: 700px;
+  margin: 10px auto;
+  padding: 30px;
+}
+
+.form-section label {
+  display: block;
+  margin: 12px 0 6px;
+  font-weight: 600;
+  color: #444;
+}
+
+.form-section input[type="text"],
+.form-section input[type="number"],
+.form-section input[type="password"] {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 1px solid #e6e6e6;
+  box-shadow: none;
+  margin-bottom: 8px;
+  font-size: 1rem;
+}
+
+.form-buttons {
+  display: flex;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.btn-primary {
+  padding: 12px 22px;
+  border-radius: 12px;
+  border: none;
+  background: linear-gradient(135deg, #ac39cf, #ec74d6);
+  color: #fff;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.btn-secondary {
+  padding: 12px 22px;
+  border-radius: 12px;
+  border: 1px solid #ccc;
+  background: #fff;
+  color: #333;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.message {
+  margin-top: 12px;
+  padding: 12px 14px;
+  border-radius: 10px;
+  display: none;
+}
+
+.message.success { background: #e5fff1; color: #0f8f4a; border: 1px solid #bfead0; }
+.message.error { background: #ffecec; color: #d60000; border: 1px solid #f5c2c2; }
+
+/* =====================
+   RESPONSIVE
+===================== */
+@media(max-width: 1200px) {
+  .dashboard-cards {
+    flex-direction: column;
+  }
+}

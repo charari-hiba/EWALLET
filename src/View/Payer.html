@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Payer - E-Wallet</title>
+  <link rel="stylesheet" href="/src/Css/dashboard.css">
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="sidebar-logo">
+      <img src="/src/assets/e-Wallet6.gif" alt="Logo E-Wallet">
+      <h2>E-Wallet</h2>
+    </div>
+    <ul class="sidebar-menu">
+      <li><a href="dashboard.html">Tableau de bord</a></li>
+      <li><a href="#">Transactions</a></li>
+      <li><a href="#">Envoyer</a></li>
+      <li><a href="#">Profil</a></li>
+      <li><a href="index.html">Se déconnecter</a></li>
+    </ul>
+  </aside>
+  <main class="main-content">
+    <header class="topbar">
+      <h1>Payer</h1>
+    </header>
+
+    <section class="form-section">
+      <div class="card form-card">
+        <h2>Payer</h2>
+
+        <label for="paymentTitle">Titre / Description :</label>
+        <input id="paymentTitle" type="text" placeholder="Ex: paiement facture" />
+
+        <label for="paymentAmount">Montant (MAD) :</label>
+        <input id="paymentAmount" type="number" min="1" placeholder="Montant" />
+
+        <div class="form-buttons">
+          <button id="payerBtn" class="btn-primary">Payer</button>
+          <button id="annuler" class="btn-secondary" onclick="window.location.href='dashboard.html'">Annuler</button>
+        </div>
+
+        <div id="message" class="message" role="status" aria-live="polite"></div>
+      </div>
+    </section>
+  </main>
+
+  <script type="module" src="/src/Controller/payercont.js"></script>
+</body>
+</html>
